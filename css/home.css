@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fdfdfd;
+    background-image: url('/data/images/simple-abstract-corporate-business-professional-presentation-background_59535-8162.avif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    color: #333;
+}
+
+/* =================== HEADER =================== */
+header {
+    background: linear-gradient(90deg, #000000, #2c3e50);
+    color: #fdfdfd;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+header h1 {
+    flex: 1;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+header .logo img {
+    height: 90px;
+    width: 90px;
+    border-radius: 8px;
+    border: 2px solid #fdfdfd;
+}
+
+/* =================== NAVBAR =================== */
+nav {
+    background: linear-gradient(90deg, #3498db, #2980b9);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    gap: 15px;
+}
+
+nav li {
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+nav li a {
+    color: #fdfdfd;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+nav li a.active, nav li a:hover {
+    text-decoration: underline;
+    color: #f1c40f;
+    transform: scale(1.05);
+}
+
+/* =================== LOGIN BOX =================== */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.login-box h2 {
+    margin-bottom: 15px;
+    color: #3498db;
+    font-weight: 700;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: border-color 0.3s ease;
+}
+
+.login-box input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(90deg, #3498db, #2980b9);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.login-box button:hover {
+    background: linear-gradient(90deg, #2980b9, #1f618d);
+}

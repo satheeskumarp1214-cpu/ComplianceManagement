@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lodge Complaint</title>
+  <link rel="stylesheet" href="/css/lodgeComplaint.css">
+</head>
+<body>
+
+<header>
+  <h2>Lodge Complaint</h2>
+</header>
+
+<nav class="main-nav">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="lodgeCompliant.html" class="active">Lodge Complaint</a></li>
+    <li><a href="track.html">Track</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="complaint-container">
+  <form class="complaint-form">
+    <label for="title">Complaint Title</label>
+    <input type="text" id="title" required>
+
+    <label for="category">Category</label>
+    <select id="category" required>
+      <option value="">Select Category</option>
+      <option value="login">Login Issue</option>
+      <option value="payment">Payment</option>
+      <option value="account">Account</option>
+      <option value="other">Other</option>
+    </select>
+
+    <label for="details">Details</label>
+    <textarea id="details" rows="5" required></textarea>
+
+    <label for="file">Attach File</label>
+    <input type="file" id="file">
+
+    <button type="submit">Submit Complaint</button>
+  </form>
+</div>
+<script src="/js/lodgecomplaint.js"></script>
+</body>
+</html>

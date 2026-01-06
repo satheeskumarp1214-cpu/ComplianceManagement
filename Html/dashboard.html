@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compliance Management Dashboard</title>
+  <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+
+<header class="dashboard-header">
+  <h2>Dashboard</h2>
+</header>
+
+<nav class="main-nav">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="lodgeCompliant.html">Lodge Complaint</a></li>
+        <li><a href="track.html">Track</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="dashboard-body">
+
+  <section class="stats">
+    <div class="stat-box">
+      <h3>Total Complaints</h3>
+      <p>120</p>
+    </div>
+    <div class="stat-box">
+      <h3>Resolved</h3>
+      <p>85</p>
+    </div>
+    <div class="stat-box">
+      <h3>Pending</h3>
+      <p>35</p>
+    </div>
+  </section>
+
+  <section class="overview">
+    <h3>Status Overview</h3>
+    <div class="status-cards">
+      <div class="status-card total">
+        <h4>Total</h4>
+        <p>120</p>
+      </div>
+      <div class="status-card resolved">
+        <h4>Resolved</h4>
+        <p>85</p>
+      </div>
+      <div class="status-card pending">
+        <h4>Pending</h4>
+        <p>35</p>
+      </div>
+      <div class="status-card inprogress">
+        <h4>In Progress</h4>
+        <p>10</p>
+      </div>
+      <div class="status-card rejected">
+        <h4>Rejected</h4>
+        <p>5</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="recent">
+    <h3>Recent Complaints</h3>
+    <ul>
+      <li>Complaint 01 - Login issue</li>
+      <li>Complaint 02 - Payment delay</li>
+      <li>Complaint 03 - Account suspension</li>
+      <li>Complaint 04 - UI Bug</li>
+    </ul>
+  </section>
+
+</div>
+
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

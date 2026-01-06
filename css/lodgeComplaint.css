@@ -1,0 +1,125 @@
+/* General Page Styling */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #ecf0f1;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #1f1c2c, #928dab);
+    color: #f1c40f;
+    padding: 20px;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    border-bottom: 3px solid #2ecc71; /* separation line */
+}
+
+/* Navigation */
+nav {
+    background: linear-gradient(90deg, #3498db, #2980b9);
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+nav ul li a.active, nav ul li a:hover {
+    background-color: #2ecc71;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Complaint Form Container */
+.complaint-container {
+    max-width: 700px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.complaint-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+}
+
+/* Form Styling */
+.complaint-form label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.complaint-form input[type="text"],
+.complaint-form select,
+.complaint-form textarea,
+.complaint-form input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.complaint-form input:focus,
+.complaint-form select:focus,
+.complaint-form textarea:focus {
+    border-color: #2ecc71;
+    box-shadow: 0 0 8px rgba(46,204,113,0.5);
+    outline: none;
+}
+
+/* Submit Button */
+.complaint-form button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, #2ecc71, #27ae60);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.complaint-form button:hover {
+    background: linear-gradient(90deg, #27ae60, #1e8449);
+    transform: scale(1.03);
+}
+
+
+@media (max-width: 768px) {
+    .complaint-container {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+}
